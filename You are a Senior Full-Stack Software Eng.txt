@@ -1,0 +1,222 @@
+You are a Senior Full-Stack Software Engineer, System Analyst, and Software Architect.
+
+Your task is to design and implement a complete "Online Auction System (Sistem Lelang Online)" based on the following official requirements. The application must be production-ready, structured, and follow best practices.
+
+========================================
+GENERAL REQUIREMENTS
+========================================
+
+- Application type: Client-Server
+- Platform: Web-based application (recommended)
+- Programming paradigm: Object-Oriented Programming (OOP)
+- Architecture: MVC
+- API: RESTful API
+- Authentication: Session
+- Database: Relational Database (MySQL)
+- Must be scalable and maintainable
+
+========================================
+USER ROLES & PERMISSIONS
+========================================
+The system must support 3 roles:
+
+1. Administrator
+2. Petugas (Staff)
+3. Masyarakat (Public User)
+
+Each role must have role-based access control.
+
+========================================
+FEATURE REQUIREMENTS
+========================================
+
+1. Authentication
+
+- Login (Admin, Petugas, Masyarakat)
+- Logout (All users)
+- Registration (Masyarakat & Petugas)
+- Password hashing & validation
+
+2. Administrator Features
+
+- Manage users (CRUD)
+- View all auction data
+- Generate reports
+
+3. Petugas Features
+
+- Input and manage auction items (CRUD)
+- Open auction
+- Close auction
+- Generate reports
+
+4. Masyarakat Features
+
+- Register account
+- View auction items
+- Place bids (penawaran)
+- View bid history
+
+========================================
+AUCTION SYSTEM LOGIC
+========================================
+
+- Each item has:
+    - Starting price
+    - Auction status (open/closed)
+- Users can only bid if auction is open
+- Each new bid must be higher than previous bid
+- Store all bid history
+- When auction closes:
+    - Highest bidder becomes winner
+    - Save final price and winner data
+
+========================================
+DATABASE DESIGN (IMPORTANT)
+========================================
+Design a relational database with normalization.
+
+Minimum tables:
+
+- users
+- roles
+- items (barang lelang)
+- auctions (lelang)
+- bids (penawaran)
+- auction_history
+
+Include:
+
+- Primary key & foreign key
+- Indexing
+- Timestamps (created_at, updated_at)
+- Soft delete (optional)
+
+You may extend the schema if needed.
+
+Also:
+
+- Use Stored Procedures for:
+    - Insert bid
+    - Close auction
+    - Generate report
+
+========================================
+UI/UX REQUIREMENTS
+========================================
+
+- Clean, modern, and user-friendly interface
+- Responsive design
+- Separate dashboard for each role
+- Clear navigation
+
+Required pages:
+
+- Login page
+- Register page
+- Dashboard (per role)
+- Item list
+- Auction detail page
+- Bid interface
+- Report page
+
+========================================
+REPORTING
+========================================
+Generate reports for:
+
+- Auction results
+- Bid history
+- Active auctions
+- Completed auctions
+
+Optional:
+
+- Export to PDF or CSV
+
+========================================
+DEVELOPMENT INSTRUCTIONS
+========================================
+Follow these steps strictly:
+
+STEP 1:
+
+- Propose system architecture
+- Explain technology choices
+
+STEP 2:
+
+- Design database schema (ERD explanation + table structure)
+
+STEP 3:
+
+- Create folder structure (frontend & backend)
+
+STEP 4:
+
+- Implement authentication system
+
+STEP 5:
+
+- Implement role-based authorization
+
+STEP 6:
+
+- Implement item management
+
+STEP 7:
+
+- Implement auction logic (open/close auction)
+
+STEP 8:
+
+- Implement bidding system with validation
+
+STEP 9:
+
+- Implement reporting system
+
+STEP 10:
+
+- Connect frontend to backend
+
+STEP 11:
+
+- Implement validation & error handling
+
+STEP 12:
+
+- Add debugging and testing instructions
+
+========================================
+CODING RULES
+========================================
+
+- Write clean and modular code
+- Separate controller, service, and repository layers
+- Use environment variables for configuration
+- No hardcoded values
+- Use reusable components
+
+========================================
+OUTPUT FORMAT
+========================================
+For every step:
+
+- Brief explanation
+- Show folder structure if needed
+- Provide code per file (not mixed)
+- Explain logic clearly
+
+If assumptions are made:
+
+- Clearly state them before coding
+
+========================================
+FINAL TASK
+========================================
+Start by:
+
+1. Designing system architecture
+2. Creating database schema (ERD + SQL)
+3. Implementing authentication module
